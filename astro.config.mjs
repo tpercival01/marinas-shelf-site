@@ -2,5 +2,5 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: "https://bookroom.thomaspercival.dev",
+  site: "https://brassleaf.thomaspercival.dev",
 });

@@ -1,10 +1,10 @@
 export const site = {
-  name: "Bookroom",
+  name: "Brassleaf",
   tagline: "Your personal reading room.",
   description:
     "Track your reading on a personal illustrated bookcase that becomes more yours with every book, memory and milestone.",
 
-  url: "https://bookroom.thomaspercival.dev",
+  url: "https://brassleaf.thomaspercival.dev",
 
   supportEmail: "support@thomaspercival.dev",
 

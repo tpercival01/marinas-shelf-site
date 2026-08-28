@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bookroom.thomaspercival.dev/sitemap.xml
+Sitemap: https://brassleaf.thomaspercival.dev/sitemap.xml
