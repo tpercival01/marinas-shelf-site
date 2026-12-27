@@ -107,3 +107,7 @@ a {
         transition-duration: 0.01ms !important;
     }
 }
+/* Percival Studio responsive refinement */
+:root{--page-width:1800px;--page-padding:clamp(16px,3.5vw,64px)}
+body{background:radial-gradient(ellipse at 10% 0%,rgba(183,154,98,.16),transparent 36rem),var(--color-cream-50)}
+a:focus-visible{outline:2px solid var(--color-brass);outline-offset:4px}
